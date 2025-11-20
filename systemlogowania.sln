@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "systemlogowania", "systemlogowania\systemlogowania.csproj", "{B87A8A86-F622-4C85-9988-C7CE50635109}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B87A8A86-F622-4C85-9988-C7CE50635109}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B87A8A86-F622-4C85-9988-C7CE50635109}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B87A8A86-F622-4C85-9988-C7CE50635109}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B87A8A86-F622-4C85-9988-C7CE50635109}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CCBE4B6-400B-4681-81DD-EE3F572DA750}
+	EndGlobalSection
+EndGlobal
